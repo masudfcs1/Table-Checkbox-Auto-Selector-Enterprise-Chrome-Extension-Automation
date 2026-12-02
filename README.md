@@ -9,6 +9,8 @@ A lightweight, privacy-first Chrome Extension (Manifest V3) that detects webpage
 - **Safe by Design**: Never submits forms, never triggers bulk-delete actions, and ignores header "Select All" checkboxes when selecting individual rows.
 
 ---
+<img width="482" height="612" alt="image" src="https://github.com/user-attachments/assets/ffe71696-cb7e-4786-acf0-c893f778f36e" />
+<img width="474" height="614" alt="image" src="https://github.com/user-attachments/assets/362cf6cc-969d-44ac-b399-f14a92a82f58" />
 
 ## Project Architecture
 
