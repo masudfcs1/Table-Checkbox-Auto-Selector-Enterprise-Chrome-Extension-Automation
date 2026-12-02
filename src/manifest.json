@@ -1,0 +1,53 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Table Checkbox Auto Selector",
+  "short_name": "TableSelector",
+  "version": "1.0.0",
+  "description": "Enterprise-grade smart table item search and automatic row checkbox selector. Local-only, privacy-first.",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "src/popup/index.html",
+    "default_title": "Smart Table Checkbox Auto Selector",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "options_page": "src/options/index.html",
+  "background": {
+    "service_worker": "background/service-worker.js",
+    "type": "module"
+  },
+  "commands": {
+    "preview-matches": {
+      "suggested_key": {
+        "default": "Alt+Shift+P"
+      },
+      "description": "Preview matching table rows"
+    },
+    "select-matches": {
+      "suggested_key": {
+        "default": "Alt+Shift+S"
+      },
+      "description": "Select matching table row checkboxes"
+    },
+    "clear-selection": {
+      "suggested_key": {
+        "default": "Alt+Shift+C"
+      },
+      "description": "Clear extension-applied selections"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}
